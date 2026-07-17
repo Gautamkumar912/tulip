@@ -80,12 +80,8 @@ Add screenshots or GIFs here.
 - Audio-reactive animations
 - Save flower creations
 
-## 👨‍💻 Author
-
-**Gautam bhardwaj**
-
-Instagram: @ohh.gautam
-
-## 📜 License
-
-This project is open source and available under the MIT License.
+## 👨‍💻 Developer
+**Gautam Bhardwaj**  
+📸 Instagram: [@ohh.gautam](https://www.instagram.com/ohh.gautam?igsh=aXgyN3VzMGtlcWFp)  
+---
+*Built with passion for AI and Spatial Computing.*
